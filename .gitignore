@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Environment
+env/
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Static files
+staticfiles/
+media/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# JetBrains
+*.iml
+
+# backups
+*~
